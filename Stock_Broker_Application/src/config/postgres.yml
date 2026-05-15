@@ -1,0 +1,7 @@
+host: localhost
+port: 5432
+username: postgres
+password: mysql@1715
+dbName: postgres
+timezone: Asia/Kolkata
+sslmode: disable
